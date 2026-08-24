@@ -1,0 +1,6 @@
+{
+  "name": "مساعد الأستاذ - Teacher Assistant",
+  "description": "تطبيق متكامل للأستاذ والمعلم لإدارة الأقسام والتلاميذ، ومتابعة الحضور والغياب والعلامات والمعدلات والتقييم والإحصائيات والتقارير وتصدير Excel/PDF مع دعم Firebase والمزامنة الفورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
